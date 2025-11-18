@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Skillmatch",
+    "slug": "skillmatch",
+    "version": "1.0.0",
+    "assetBundlePatterns": ["**/*"],
+    "platforms": ["ios", "android", "web"],
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
